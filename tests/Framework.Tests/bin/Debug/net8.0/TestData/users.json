@@ -1,0 +1,5 @@
+{
+  "standard": { "username": "standard_user",   "password": "secret_sauce", "description": "Valid standard user" },
+  "locked":   { "username": "locked_out_user", "password": "secret_sauce", "description": "Locked out user" },
+  "invalid":  { "username": "bad_user",        "password": "wrong_pass",   "description": "Invalid credentials" }
+}

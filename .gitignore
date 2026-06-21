@@ -1,0 +1,8 @@
+# --- Test framework artifacts ---
+allure-results/
+allure-report/
+**/*-trace.zip
+logs/
+TestResults/
+playwright-report/
+.playwright/
